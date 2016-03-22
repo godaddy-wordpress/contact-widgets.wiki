@@ -1,1 +1,1 @@
-Welcome to the wp-contact-widgets wiki!
+Welcome to the Contact Widgets wiki!
